@@ -1,0 +1,7 @@
+Student Record Processing System
+
+Module Logic:
+1. Accept student data.
+2. Store student records.
+3. Display student details.
+
