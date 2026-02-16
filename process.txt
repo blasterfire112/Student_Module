@@ -5,3 +5,13 @@ Module Logic:
 2. Store student records.
 3. Display student details.
 
+Algorithm Steps:
+4. Validate student ID format.
+5. Check duplicate entries.
+6. Ensure marks are within valid range (0-100).
+
+Data Validation Logic:
+- Student ID must be unique.
+- Marks must be numeric.
+- Name should not be empty.
+
