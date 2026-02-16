@@ -15,3 +15,6 @@ Data Validation Logic:
 - Marks must be numeric.
 - Name should not be empty.
 
+Performance Improvement:
+- Optimize record lookup using indexing.
+
